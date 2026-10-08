@@ -1,4 +1,4 @@
-# AK — Forever Love
+
 
 A private, two-user romantic memory journal built with React + Vite + Tailwind CSS, Node.js + Express, PostgreSQL, JWT, bcrypt, Multer, and the browser MediaRecorder API.
 
